@@ -1,0 +1,28 @@
+
+# Pulumi stack config
+*.pyc
+
+# Python
+venv/
+__pycache__/
+
+# Pulumi
+.pulumi/
+Pulumi.*.yaml
+!Pulumi.yaml
+
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment files
+.env
+
+# Logs
+*.logPulumi.*.yaml
